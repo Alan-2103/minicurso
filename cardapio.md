@@ -5,10 +5,10 @@
 - 
 
 ## Terça
-- 
+- Frango
 
 ## Quarta
-- 
+- Macarrão
 
 ## Quinta
 - 
